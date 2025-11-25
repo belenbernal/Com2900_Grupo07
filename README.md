@@ -8,7 +8,6 @@
 |----------------|-----|----------------|
 | Bernal, Ana Belen | 41713487 | belenbernal |
 | Melgarejo, Francisco Sebastian | 45419275 | franmelga |
-| Perez Pachecho, Melanie Camila | 42930901 | MelaniePacheco1 |
 
 ## 📋 Información del Proyecto
 - **Materia:** 3641 - Bases de Datos Aplicada
