@@ -3,7 +3,7 @@
 -- GRUPO: 07
 -- Integrantes:
 -- Bernal, Ana Belen - 41713487
--- Perez Pacheco, Melanie Camila - 42930901
+-- Melgarejo, Francisco Sebastian - 45419275
 -------------------------------------------------
 -- Creacion de la base de datos, los esquemas 
 -- y las tablas.
@@ -73,7 +73,7 @@ IF OBJECT_ID('Gastos.CategoriaGasto','U') IS NULL
 BEGIN
     CREATE TABLE Gastos.CategoriaGasto (
         IdCategoriaGasto INT IDENTITY(1,1) PRIMARY KEY,
-        Descripcion NVARCHAR(100) NOT NULL -- Ej: 'Servicios Públicos', 'Honorarios', 'Limpieza'
+        Descripcion NVARCHAR(100) NOT NULL
     );
 END
 GO

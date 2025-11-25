@@ -4,7 +4,6 @@
 -- Integrantes:
 -- Bernal, Ana Belen - 41713487
 -- Melgarejo, Francisco Sebastian - 45419275
--- Perez Pacheco, Melanie Camila - 42930901
 -------------------------------------------------
 -- Carga los datos maestros iniciales 
 -- que son necesarios para la importación.
@@ -41,13 +40,8 @@ GO
 -- Se cargan las categorías extraídas del JSON y del CSV de Proveedores
 MERGE INTO Gastos.CategoriaGasto AS T
 USING (VALUES
-    ('BANCARIOS'),
-    ('LIMPIEZA'),
-    ('ADMINISTRACION'),
     ('SEGUROS'),
     ('GASTOS GENERALES'),
-    ('SERVICIOS PUBLICOS-Agua'),
-    ('SERVICIOS PUBLICOS-Luz'),
     ('GASTOS BANCARIOS'),
     ('GASTOS DE ADMINISTRACION'),
     ('GASTOS DE LIMPIEZA'),
@@ -68,5 +62,5 @@ WHEN NOT MATCHED BY TARGET THEN
     VALUES (S.NombreEmpresa, S.CUIT);
 GO
 
-PRINT '>>> Carga de datos maestros completada. <<<';
+PRINT 'Carga de datos maestros completada.';
 GO
